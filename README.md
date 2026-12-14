@@ -4,8 +4,10 @@
 
 Building fast, responsive, and user-focused web applications—currently shipping production UI updates at **TimesAspire** and leveraging AI-assisted workflows to deliver clean, maintainable frontend code.
 
-🌐 **Portfolio:**  [shaziya-khanam-portfolio.netlify.app/](https://shaziya-khanam-portfolio.netlify.app/) 
+🌐 **Portfolio:**  [shaziya-khanam-portfolio.netlify.app](https://shaziya-khanam-portfolio.netlify.app/) 
+
 💼 **LinkedIn:** [linkedin.com/in/shaziya-khanam-26ba48258](https://www.linkedin.com/in/shaziya-khanam-26ba48258/)  
+
 📧 **Email:** [khanamshaziya888@gmail.com](mailto:khanamshaziya888@gmail.com)
 
 ---
